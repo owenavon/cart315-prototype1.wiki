@@ -1,6 +1,7 @@
 ## Hypothesis Question
 Will the player understand that they must collide into a specific block to spawn the door?
-****
+
+
 ## Notes from playtest
 * Most play testers enjoyed the guiding riddles and found the game to be rather intuitive and easy to understand.
 * Every user assumed that the flashlight asset was designed to be picked up and used as a POV element. This was an oversight on my end, as I only intended it to be used as a light source.
@@ -9,7 +10,8 @@ Will the player understand that they must collide into a specific block to spawn
 * Another player mentioned that once they find information like riddles, and instructions, they wished that they had the ability to refer to the vital information at anytime. Perhaps adding a journal function would suffice this request.
 * One user did not want to go down the cave entrance as they thought it was a trap. They eventually decided to risk the decision, and it paid off.
 * Most users were slightly confused with the spawn location of the door, as it spawned on top of the block. The user could also spawn several instances of the door by simply touching the block.
-****
+
+
 ## Reflection
 The playtest allowed me to understand that all users acquire a different amount of gaming knowledge. Some where able to navigate the map with speed and precision, while others are just getting comfortable with navigation structures. While building the prototype, I found myself wondering how my riddles and puzzles may be interpreted. My objective was to balance difficulty with satisfaction, and make sure that the user puts in the work in order to receive the award. All this to say, I learned that it is very challenging to produce a role playing / puzzle game that will incite all players. I assume this why the difficulty level of most puzzle increases as a player gets through the game.
 
